@@ -1,0 +1,11 @@
+# Preâmbulo
+
+SUPLEMENTO AO BOLETIM OFICIAL Nº 39, DE 27 DE SETEMBRO DE 1999 ESTATUTO DOS MAGISTRADOS JUDICIAIS E DO CONSELHO SUPERIOR DA MAGISTRATURA A despeito da moldura axiológica dentro da qual a Constituição da República da Guiné-Bissau de 1973 desenhava a silhueta do Estado, limitando-se a definir os tribunais como órgão de Administração da Justiça, marcando-lhe apenas um traço formal, segundo o qual lhe era atribuída a nomeação e promoção de juízes entregue à competência própria do Governo, a “função judicial” desenvolvia-se despojada das garantias de independência que constituem a trave mestra da sua afirmação autonómica em termos de divisão do poder, não obstante no artigo 95º, nº 2, se dizer serem os juízes independentes, e só deverem a obediência à lei e à sua consciência.
+
+“Esta situação era consequência lógica do sistema do partido único a que também não eram alheias a falta de recursos humanos e de quadros com preparação específica para darem corpo ao imperativo constitucional da edificação de um poder judicial independente”.
+
+A instauração da democracia pluralista no país permitiu, na revisão pontual entretanto efectuada, a consagração no texto constitucional dos tribunais como órgãos de soberania (artigo 119º); uma posição jurídica idêntica à dos outros órgãos de poder e detentor exclusivo da administração da justiça incumbindo aos tribunais assegurar a defesa dos direitos e interesses legalmente protegidos dos cidadãos, reprimir a violação da legalidade democrática e dirimir os conflitos de interesses públicos e privados. Constituindo o pano de fundo, à sombra do qual se vai moldar a nova Organização Judiciária Guineense, o poder judicial representa, por um lado, uma ruptura com o sistema constitucional anterior e, por outro, a afirmação do auto-governo da magistratura judicial, factor inquestionavel￾mente caracterizador da independência dos tribunais, face aos restantes órgãos de poder.
+
+Assim, o presente estatuto simboliza um marco importante na materialização desse desiderato e nesta conformidade e sob proposta do Governo, a Assembleia Nacional Popular decreta nos termos da alínea c) do nº 1 do artigo 85º e alínea e) do nº 1 do artigo 100º, ambos da Constituição, o seguinte:
+
+CAPÍTULO I Disposições gerais
