@@ -1,0 +1,9 @@
+# Preâmbulo
+
+Decreto n'-' 11/2000 CHIA<;AO DE PAHOLJE NACIONAL DO GRUPO fll II HAS f)F OF1/\NGO l :1111sc:Hint(: /Jp q11t! ii prolu(;1,:;io do 111P10 arnhienlEl na C 1111H' Elissa u r' u 111 I ,1c tor 111tlisp~ns,)vel ao desenvolv1111(1111 () t1;m11011io'.;o do p;li'.;, o GllvPrno ,tprovou a l..ui 011acJrn r!;i:, Aru;i:; l)rol1Jq1il;1:;, q11n 1111iv1\ il illritmir;,10 rl1J r!ilnre11tc:; c,1\nqori;is a:; ilrniltci d(' 111tnresse para ii c:c)11•;nrv,1<,:,w c1q;1 cl;i:;:;if1c,1<_:;10 vnn\1.i ,1 1u:;\ificar·se. <;UINE-BISSAU OFICIAL Numero49 Os pedldos de assinatura ou numeros avulsos do• oletlmOllclal• devem sor dirigidos a Direc~ao Comercial da INACEP-lmp,r/t a N~qlonal, Empresa Publica -, Avenida do Brasil, Apartado 287-1204 Bl sau qo~~x. -Bissau Guine ••Bissau o Grupo de ilhas de Orang1 , no 'Arqulpelago dos Bijag6s, constitui inequivocame 1te um conjunto que apresenta uma elevada diversid, 1de bl0l6gica tanto a nfvel da fauna come da flora, de dflstacac,o valor cultural, estetico e cientrfico para o pals.
+
+Justifica-se, pois, a proteci;a< e a donserva9ao de todos os ecossistemas daquele grupo de ilhas, homaaonde damente dos seus ecossistem 1s lr)arterados ocorrem especies e habitats de e evadC\rvalor 6'1ol6gfco, cuja preserva<;:ao constitui o principal objectlvo: do estabelecimento desta area prote Jida, Com a criac;:ao do Parque Naci,inal1dol Grupo ae-11nas de Orange pretende-se tamben pro'mover' a· gesUto racional dos recurses naturais favonecendo a. sua utilizar,:ao duravel a fim de garantir I compiatlbllizaQAo das actividades econ6micas ou poten ;ials;c(!)m a conservar,:ao das caracterfsticas dos seus cosslstemas Assim, e vis to o disposto no a tigo .1 Ill da Lei Cuadro das Areas Protegidas.
+
+O Governo decreta , nos termo: do n11 12 do artlgo 10011 da Constitui9ao, o seguinte:
+
+CAPfTULO DISPOSl~OES G, :RAIS
