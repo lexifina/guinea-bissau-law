@@ -1,0 +1,15 @@
+# Preâmbulo
+
+Decreto n2 13/97 de 26 de Maio PREÂMBULO O artigo 122 do Decreto-Lei n2 4/94 de 2 de Agosto que aprova a Lei Geral das Pescas dispõe que compete ao Minis­ tério das Pescas estabelecer por via de regulamentos adequados, condicionamentos ao exercício da pesca ou prever as condições e critérios para a sua aplicação, tendo em vista nomeadamente a conservação, gestão e explo­ ração racional, fomento e valorização dos recursos, bem como a adequação da pesca aos níveis da produtividade dos recursos disponíveis.
+
+O sector da pesca artesanal tem sido objecto da maior atenção por parte do Mi1i1istério das Pescas, a vários títulos.
+
+O potência! produtivo das águas da Guiné-Bissau é consi­ derável..Os__recursos haliêuticos,. designadamente os da zona insularoestuarina, são particularmente adaptados à captura por comunidades de pescadores artesanais. E, por sua vez, o desenvolvimento destas actividades responde a preocupações de desenvolvimento nacional e de promoção do bem-estar das populações das várias regiões, nomea­ damente das ilhas do conjunto insularoestuarino. O desen­ volvimento destas actividades vai também ao encontro de um desejo de protecção do meio ambiente e da procura de uma conciliação harmoniosa entre os objectivos de fomento das pescas e de preservação do meio ambiente.
+
+A reflexão sobre as políticas de gestão do sector artesa­ nal apontam para metodologias de intervenção que acen­ tuem e garantam a participação efectiva das populações à gestão dos recursos em determinadas áreas através de mecanismos de co-gestão, e para uma administração do sector que conduza a benefícios tangíveis em favor dessas populações. Naturalmente, estas orientações devem ficar subordinadas às normas imperativas de organização admi­ nistrativa do Estado. Estas linhas de acção devem privi­ legiar também o apoio às comunidades e associações de pescadores sem que, não obstante, o Estado se substitua a estas entidades. Por outro lado, há que impor e, se for caso disso, adaptar, as normas voltadas directamente para a .conservação dos recursos.
+
+Faz-se assim urgente a necessidade de definir duas séries de medidas relativas ao ordenamente da pesca artesanal. Aliás, para o efeito Ministério das Pescas diligen­ ciou vários estudos e inquéritos para um melhor conheci­ mento do sector que um relatório separado de apr.esenta­ ção deste diploma expõe em pormenor. A primeira série de medidas respeita aos princípios da política relativa à pesca artesanal. A segunda concerne nomras de natureza admi­ nistrativa e técnica voltadas para a protecção dos recursos.
+
+Nesta conformidade, mediante proposta do Ministro das Pescas, o Governo decreta, nos termos do artigo 100, nQ 2, da Constituição, o seguinte:
+
+CAPÍTULO 1 DISPOSIÇÕES PRELIMINARES ARTIGO 1 2 (Objecto) O presente diploma tem por objecto regulamentar as actividades de pesca artesanal da Guiné-Bissau, tendo em conta as suas características e necessidades específicas, no quadro da legislação aplicável, designadamente da Lei Geral das Pescas aprovada pelo Decret6 Lei nQ 4/94 de 2 de Agosto
