@@ -1,0 +1,3 @@
+# Assinaturas
+
+PROMULGADO EM /--/-É-/1995 PUBLIQUE-SE O PRESIDENTE DA REPUBLICA orçamentais
