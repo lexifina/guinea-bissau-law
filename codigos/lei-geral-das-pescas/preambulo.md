@@ -1,17 +1,21 @@
 # Preâmbulo
 
-Decreto-Lei n.o 2/86 de 29 Março A elaboração sobre a pesca é uma necessidade que tem sido frequentemente sublinhada, visto que os Diplomas coloniais em vigor já não estão adaptados às realidades da República da Guiné-Bissau.
+Decreto-Lei n.º 10/2011 de 7 de Junho A Lei n.º 3/85, de 17 de Maio, que delimita as áreas marítimas da Guiné-Bissau, determina que o país exerce soberania sobre uma extensão de Mar Territorial com a largura de 12 milhas marítimas e jurisdição sobre uma Zona Económica Exclusiva de 200 milhas.
 
-Alguns textos, tais como o Decreto n.o 24/78, de 7 de Agosto, vieram solucionar alguns problemas urgentes. Contudo, estes diplomas nunca se inseriram numa perspectiva global e coerente com vista a assegurar uma gestão adequada das pescas na República da Guiné-Bissau. A falta de um quadro jurídico apropriado tem, por outro lado, comprometido uma fiscalização eficaz das actividades de navios de pesca estrangeiros.
+O mesmo diploma estabelece ainda que a Guiné-Bissau exerce direitos soberanos sobre os recursos biológicos aquáticos existentes nas referidas áreas marítimas.
 
-O presente diploma sobre a pesca reflecte os parâmetros essençiais da Convenção das Nações Unidas sobre o Direito do Mar, de 12 de Dezembro de 1982, de que a Guiné-Bissau é signatária. Este documento veio consagrar novos direitos e responsabilidades dos Estados em relação aos recursos vivos das águas marítimas adjacentes às suas costas. A maior parte dos Estados tem vindo a consagrar os referidos direitos e responsabilidades.
+Neste contexto, torna-se necessário definir um quadro legal adequado à conservação e à preservação, à gestão e ao aproveitamento sustentável dos referidos recursos e que sejam objecto de exploração pela pesca.
 
-O quadro jurídico presente visa facilitar a realização do objectivo de exploração dos recursos vivos do conjunto das águas marítimas sob a jurisdição da República da Guiné-Bissau no interesse do Povo Guineense. O texto autoriza a implementação de regimes juridicos mais favoráveis para navios de pesca da Guiné-Bissau e, em geral, para todas as actividades de pesca artesanal. A fiscalização, o contôle e o enquadramento estritos das actividades dos navios de pesca estrangeiros será possivel, paralelamente ao desenvolvimento dos meios materiais de fiscalização, mediante o recurso a uma série de técnicas jurídicas, obrigações e possibilidades de acção que o texto consagra. Por outro lado, os armadores estrangeiros conhecerão concretamente o quadro jurídico que, conjuntamente com o Código dos Investimentos, vir a constituir a referência legislativa embrelação a qual poderão efectuar as suas opções de natureza económica.
+O quadro legal que regula o exercício da pesca nas águas sob soberania e jurisdição nacionais é o Decreto-Lei n.º 2/86, de 29 de Março, sucessivamente alterado pelos Decretos-lei n.º 4/ 94, de 2 de Agosto, e 6-A/2000, de 22 de Agosto.
 
-Enfim, o presente Diploma sobre a Pesca pretende igualmente constituir um instrumento susceptível de favorecer a cooperação internacional no sector das Pescas, nomeadamente no plano regional. Nesta mesma ordem de ideiais, o Diploma faciliterá a colaboração entre os diferentes Departamentos do Estado em prol do bem-estar do Povo Guineense.
+O referido quadro legal, mostrando-se desarticulado e omisso em vários aspectos, carece de revisão e actualização profundas, nomeadamente em matérias de seguimento, controlo e fiscalização das actividades de pesca, de exploração e gestão dos recursos biológicos aquáticos e de inspecção hígio-sanitária e controlo de qualidade de produtos da pesca.
 
-Finalmente, o presente Diploma define um quadro jurídico a ser concretizado por meio de textos legais de aplicação, entre os quais, alguns deverão ser adoptados sem demora, outros mais tarde, a medida das necessidades e do desnvolvimento das capacidades administrativas do País.
+Com a presente revisão, pretende-se, ainda, verter para o ordenamento jurídico interno alguns princípios universais do Código de Conduta para a Pesca Responsável, bem como determinadas obrigações de preservação da biodiversidade dos sistemas naturais, consagradas na Convenção da Diversidade Biológica.
 
-Nestes termos o Conselho de Estado decreta, na disposicão do artigo 62.o n.o 1 da Constituição, o seguinte:
+Por outro lado, a necessidade de harmonização das políticas e legislações das pescas dos Estados-membros da Comissão Sub-Regional das Pescas, designadamente em matéria de preservação, conservação e exploração dos recursos biológicos aquáticos obriga a que as normas acordadas no âmbito da referida organização sejam acolhidas pelo ordenamento jurídico guineense.
 
-TITULO I Disposicöes Preliminares
+Outros objectivos que se perseguem com o presente diploma são a clarificação de determinadas normas e conceitos, e a melhor sistematização das matérias consagradas no diploma objecto de revisão.
+
+Assim, Sob proposta do Secretário de Estado das Pescas, o Governo, decreta, nos termos da alínea d), do n.º 1 do artigo 100.º, da Constituição da República, o seguinte:
+
+CAPÍTULO I DAS DISPOSIÇOES GERAIS
