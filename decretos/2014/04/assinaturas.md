@@ -1,0 +1,13 @@
+# Aprovação, promulgação e assinaturas
+
+Aprovado em Conselho de Ministro de 4 de setembro de 2013. –O primeiro-ministro, Rui Duarte de Barros.
+
+O ministro das Pescas e dos Recursos Haliêuticos, Mário Lopes da Rosa.
+
+Promulgado em 2 de abril de 2013.
+
+Publique-se.
+
+O Presidente da República de Transição, Manuel Serifo Nhamadjo.
+
+ORGANIGRAMA DO MINISTÉRIO DAS PESCAS E DOS RECURSOS HALlÊUTICOS CONSELHO MINISTRO CONSELHO DIRETIVO NACIONAL DAS PESCAS SERVIÇOS DE APOIO, CONCEÇÃO E PLANEAMENTO GABINETE DO GABINETE DOS MINISTRO SERVIÇOS JURÍDICOS GABINETE DE ESTUDOS E SECRETARIA-GERAL PLANEAMENTO DAS PESCAS SECRETÁRIO-GERAL DIREÇÃO DE SERVIÇOS DE EXECUÇÃO ADMINISTRAÇÃO E FINANÇAS DGPI DGPA R F RRH R P DSLRN DSIM DSLRE DSADP DRPA CIPA FISCAP APP INFOPESCA
