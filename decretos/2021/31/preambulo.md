@@ -1,0 +1,13 @@
+# Preâmbulo
+
+A Lei n.º 5/2010 de 27 de maio, que incorpora e concretiza as diversas diretivas e atos finais da UEMOA e da CEDEAO, respetivamente, sobre o setor das tecnologias de informação e comunicação, estabelece o regime jurídico aplicável à política do Governo relativa aos serviços e redes da tecnologia de informação e comunicação e cria e define, entre outras, as competências da Autoridade Reguladora nacional neste domínio com vista a promover o desenvolvimento das tecnologias de informação e comunicação na Guiné-Bissau mediante a definição de um quadro jurídico adequado de acordo com as exigências da liberalização e da concorrência; promover edar ênfase ao papeldas | Número 13 Os pedidos de assinatura ou anúncios avulsos do “Boletim Oficial” devem ser dirigidos à Direção Comercial da INACEP - Imprensa Nacional, Empresa Pública -, Avenida do Brasil, Apartado 287 - 1204 Bissau Codex - Bissau Guiné-Bissau. Contactos: Tm. 96 628 08 21 - 95710 30 30
+
+- Email: inacepcomercialQgmail.com EMENTO tecnologias de formação e comunicação como instrumento fundamental do desenvolvimento económico e social; criar condições favoráveis à emergência e desenvolvimento dum setor concorrencial das telecomunicações e facilitar O acesso aos serviços de telecomunicações a melhores preços.
+
+Atualmente, a incessante inovação tecnológica promove a um ritmo acelerado o surgimento de novos serviços baseados nas tecnologias de informação e comunicação que, por sua vez, desafiam as regras de gestão e exploração já estabelecidas. Para fazer face a este fenómeno, urge igualmente reforçar a capacidade regulatória da ARN, reforço esse que passa também pelas alterações articuladas e pertinentes da lei e diplomas que regem o setor.
+
+Tendo em conta que a dinâmica do mercado e a experiência prática resultante da aplicação do Decreto n.º 16/2010de22desetembrorevelaram, na maioria dos casos, a desproporcionalidade do limite máximo das sanções aplicáveis vis-àvis à natureza e gravidade das transgressões, assim como, esbate a ideia da prevenção geral e especial subjacente à aplicação de quaisquer sanções.
+
+Nesta sede, apenas se alteram os artigos 40.º e 42.º do Decreto n.º 16/2010 de 22 de setembro, a fim de atualizar de forma razoável e proporcional o valor das coimas aplicadas no âmbito das transgressões cometidas pelos operadores de rede e/ou prestadores de serviços baseados nas tecnologias de informação e comunicação, mantendo-se vigentes todas as restantes disposições.
+
+Assim, Sob a proposta do ministro de Transportes e Comunicações, o Governo decreta, nos termos da alínea d), do n.º 1, do artigo 100.º, da constituição, o seguinte:
