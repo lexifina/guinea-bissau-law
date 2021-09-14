@@ -1,0 +1,13 @@
+# Preâmbulo
+
+Resolução n.º 54/ 2021 Que Autoriza o Aumento de Beneficiários do Programa Famílias Vulneráveis Considerando as reformas económicas em curso no País, e, sobretudo, a necessidade de o Estado promover a criação de mecanismos que permitam a protecção social dos cidadãos em situação de maior vulnerabilidade;
+
+Tendo em conta que os objectivos da Política e Estratégia Nacional de Protecção Social para São Tomé e Príncipe para o período 2013-2023 enfatizam a necessidade de se eliminar a extrema pobreza em São Tomé e Príncipe através de transferências monetárias condicionadas para as famílias em extrema pobreza, e de acções que facilitem a formação do seu capital humano e do seu acesso aos serviços básicos, dando prioridade às famílias em extrema pobreza com membros portadores de deficiência ou órfãos e às famílias em extrema pobreza monoparentais com filhos, através de um sistema harmonizado de intervenções do regime de protecção social e da cidadania;
+
+Considerando ainda que as metas da Política e Estratégia Nacional de Protecção Social para São Tomé e Príncipe no período 2013-2023 prevêem aumentar as prestações do programa de pensões sociais e a cobertura às pessoas pobres portadoras de deficiência ou com doenças crónicas que não podem trabalhar e, na medida da capacidade financeira do governo, estender a pensão social a outros grupos da população para estabelecer um piso de protecção social para toda a população;
+
+Atendendo que o Projecto sobre Protecção Social e Desenvolvimento das Competências (PPSDC) lançado no dia 25 de Abril de 2019 é uma iniciativa do Governo da República de São Tomé e Príncipe que pretende dar suporte a um Sistema Nacional de Protecção Social efectivo, focalizando numa primeira etapa no Programa de Famílias Vulneráveis, através de transferências monetárias condicionadas que permitam que os menores destas famílias frequentem o sistema educacional desde o nível pré-escolar ao ensino secundário;
+
+Consequente a aprovação pelo Banco Mundial de um Fundo Adicional ao Projecto de Protecção Social e Desenvolvimento de Competências (PPSDC) no dia 05 de Março de 2021, seguindo o compromisso do Gover- 1184 I SÉRIE SÃO TOMÉ E PRÍNCIPE - DIÁRIO DA REPÚBLICA N.º 71 – 14 de Setembro de 2021 no da República de São Tomé e Príncipe de aumentar o número de agregados familiares em situação de emergência e de vulnerabilidade beneficiários da Proteção Social;
+
+O venerando Conselho de Ministro, após a devida abordagem dos pressupostos do Financiamento Adicional, da execução satisfatória do Programa Família e do Programa de Resposta à Emergência Socioeconómica, nos termos da alínea c) do artigo 111.º da Constituição da República de São Tomé e Príncipe, adota a presente resolução, conforme o que se segue:
