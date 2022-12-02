@@ -1,0 +1,7 @@
+# Preâmbulo
+
+Despacho n.0 21/2022 tentável dos recursos, através da realização de estudos Preâmbulo cientlficos e da avaliação dos recursos feita com base na Desde 1998 que o Centro de Investigação Pesqueira análise de dados estatísticos que recolhe, trata e analisa.
+
+Aplicada (CIPA) é a entidade responsável pela coorde­ Os presentes estatutos espelham uma entidade mais nação e execução das atividades de investigação dos organizada, com atribuições e competências claramente recursos haliêuticos, pela elaboração e tratamento de da­ definidas e capaz de levar a cabo a importante missão dos estatlsticos do setor das pescas e pelo controlo de qualidade dos produtos de pesca na República da Guiné­ que lhe é confiada.
+
+Bissau. Foram ouvidos o ministro das Pescas e o Centro de O setor das pescas é um setor estratégico para o de­ Investigação Pesqueira Aplicada (CIPA). senvolvimento elo país. A abundancia dos recursos haliêu­ Assim, ticos propicia urna fonte de receitas ao mesmo tempo que permite um retorço da qualidade e da segurança alimen- Sob proposta do ministro das Pescas, o governo de­ tar da população. creta, nos termos das disposições combinadas da allnea Estes aspetos fundamentais tomam imperativa uma d}, dos n.ºs 1 e 2, dos artigos 100.0 e 102.0, da Constitu­ gestão sustentável dos recursos haliêuticos, implicando ição, o seguinte: 2 4. 0 SUPLEMENTO AO BOLETIM OFICIAL DA REPÚBLICA DA GUINÉ-81" ,AU N. 0 48 _______________________________________________________________________________________________
