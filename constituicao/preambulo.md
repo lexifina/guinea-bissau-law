@@ -10,4 +10,4 @@ Esta Lei Constitucional incorpora o processo de transição iniciado pela Lei Co
 
 Ao adotar esta Constituição revista, reafirmase o compromisso com a independência, a soberania, a unidade nacional, os direitos e liberdades fundamentais, o desenvolvimento sustentável, a democracia participativa e o primado da lei, interpretando a vontade popular expressa nas urnas e nas instituições representativas.
 
-TÍTULO | PRINCÍPIOS FUNDAMENTAIS - DA NATUREZA E FUNDAMENTOS DO ESTADO
+TÍTULO I PRINCÍPIOS FUNDAMENTAIS - DA NATUREZA E FUNDAMENTOS DO ESTADO
