@@ -1,36 +1,90 @@
 # Guinea-Bissau: law history in git
 
+
+Guinea-Bissau's law as a git history, on the design every country here shares: one file per unit, one commit per version on the day recorded for it, and the record that made each change as the commit's author. For now it holds no law text, only facts: Guinea-Bissau's treaty actions, a short catalogue of its laws, and facts about its legal system. `git blame` names the record behind every line; `git log` lists every action on a treaty; picking a date gives the record as it stood that day.
+
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Guinea-Bissau's national law, which global-law reads at `guinea-bissau/national/acts/`.
 
-The law of Guinea-Bissau as a git history: one file per provision, one commit per law on the day it took effect, and the law that made each change as the commit's author. `git blame` names the law behind every paragraph; `git log` lists every change; picking a date gives the text in force that day.
+**What is in it now:** no law text. [`un-treaties/`](un-treaties/README.md) records Guinea-Bissau's 81 actions (34 signatures, 25 ratifications, 21 accessions and 1 acceptance) on 55 multilateral treaties deposited with the UN Secretary-General, on 42 days from 29 July 1974 to 15 December 2021; [`treaties/`](treaties/README.md) holds WIPO Lex's record of 42 treaties Guinea-Bissau has joined or signed, one version each; [`catalogue/`](catalogue/README.md) lists the 3 laws WIPO Lex records for Guinea-Bissau (title, subject, dates and link): the 1984 Constitution, the Copyright Code of 1966 and Decree-Law No. 6/96 on industrial property; and [`legal-system/`](legal-system/README.md) holds 5 files of facts about the state from Wikidata and WIPO Lex, in one version; they are not law. [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
 
-It follows the shared design of [lexifina/global-law](https://github.com/lexifina/global-law).
+**Why there is no law text.** No official online source for Guinea-Bissau's laws was found, and its copyright code (Decree-Law No. 46 980 of 27 April 1966, extended to the territory by Decree 679/71) has no clause excluding laws from protection, so no third-party copy of the Constitution or a statute is used. The next step is an official copy of the Boletim Oficial with a text layer and a date.
 
-**What is in it now (a first build, not complete)**
+Each UN treaty is one file named from its number in the UN Treaty Collection: `un-treaties/untc-iv-11.md` is the Convention on the Rights of the Child (IV-11). WIPO Lex records are named from its ids: `treaties/treaty-19793.md` is the Paris Agreement, `catalogue/law-07611.md` the Constitution of the Republic of Guinea-Bissau.
 
-| Folder | Act | Versions | History |
-| --- | --- | ---: | --- |
-| `treaties/` | Treaty actions of Guinea-Bissau recorded by WIPO Lex (name, administering organisation, dates; no treaty text) | one per action date | From the earliest recorded action to the latest |
-| `un-treaties/` | Treaty actions of Guinea-Bissau on multilateral treaties deposited with the UN Secretary-General (UN Treaty Collection; no treaty text) | 42 | One version per action date, 1974 to 2021 (55 treaties) |
-| `catalogue/` | Catalogue of laws of Guinea-Bissau recorded by WIPO Lex (title, subject, date, link; no law text) | one per recorded date | Dated by the date WIPO Lex records for each law |
-| `legal-system/` | Legal system of Guinea-Bissau: constitution, legislature, courts, official languages (Wikidata, WIPO Lex) | 1 | Oldest version available, 30 October 2026 |
+The records are in English, with names as Wikidata, the UN Treaty Collection and WIPO Lex give them. The laws themselves are in Portuguese, the official language.
 
-**Language.** English. This repository holds metadata only.
+## Questions as git commands
 
-**Source.** Metadata only, no law text, because no official online source for Guinea-Bissau's laws was found, and its copyright code (Decree-Law No. 46 980 of 27 April 1966, extended to the territory by Decree 679/71) has no clause excluding laws from protection, so no third-party copy of a constitution or statute is used. Treaty actions, the list of laws and the constitution date come from the WIPO Lex member profile (https://www.wipo.int/wipolex/en/members/profile/GW); open facts on the legal system come from Wikidata (CC0). Both retrieved 30 October 2026. The `un-treaties` act is facts only (treaty names and the dates of signature, ratification, accession, succession, acceptance or approval) from the status pages of 78 multilateral treaties at the [UN Treaty Collection](https://treaties.un.org/), read the same day.
+| Question | Command |
+| --- | --- |
+| Every action Guinea-Bissau took on the Convention on the Rights of the Child | `git log -p --word-diff -- un-treaties/untc-iv-11.md` |
+| Which treaty action wrote each line? | `git blame un-treaties/untc-iv-11.md` |
+| Every version of the Convention's record, with the day of each | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- un-treaties/untc-iv-11.md` |
+| The record as it stood on 1 March 1990 | `python tools/on.py 1990-03-01 un-treaties untc-iv-11` |
+
+**Outside git**, we also host this record publicly, for free:
+
+- **[Ask Claude about Guinea-Bissau](https://global-law.lexifina.com/v1/try_claude?country=guinea-bissau)**: opens Claude with a first question ready.
+- **[Ask ChatGPT](https://global-law.lexifina.com/v1/try_chatgpt?country=guinea-bissau)**: the same question in ChatGPT.
+- **[Call the API in your browser](https://global-law.lexifina.com/v1/search_law?query=Rights+of+the+Child&jurisdictions=guinea-bissau)**: a search of Guinea-Bissau's record for "Rights of the Child", returned as JSON. See the [documentation here](https://lexifina.com/api/global-law).
+
+Both assistants read the record through the free Global law connector (MCP, `https://global-law.lexifina.com/mcp`); the first time, the chat gives you the link that adds it. Ask in English or in Portuguese.
+
+**Host it yourself easily.** All it takes is git and Python, and the tools run on your machine:
+
+```sh
+git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
+python3 tools/countries.py add guinea-bissau/national/acts
+python3 tools/law.py show 2026-01-01 guinea-bissau/national/acts/un-treaties/untc-iv-11.md
+```
+
+Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
 
 ## Dates
 
-Each commit is dated at noon local time. A UN treaty action is dated by the depositary's record for the day. A WIPO Lex treaty is dated by the country's own action: its ratification, accession or similar instrument, else its entry into force for the country, else signature. A catalogue entry is dated by the date WIPO Lex records for the law (promulgation, entry into force, commencement or adoption); where WIPO Lex gives only 'January 1' of a year, that date is a placeholder, not a known date. A law with no recorded date is added on 30 October 2026, the retrieval date.
+Each commit is dated at noon, Africa/Bissau, on the day recorded for the entry, and carries it in its `In-force:` trailer:
+
+- a UN treaty action, by the day the UN Treaty Collection records for it (signature, ratification, accession or acceptance); it is the day of the action, not the day the treaty came into force for Guinea-Bissau;
+- a WIPO Lex treaty, by Guinea-Bissau's ratification, accession or similar instrument (36 of 42), else its entry into force for Guinea-Bissau, else its signature;
+- a catalogue law, by the date WIPO Lex records (promulgation, entry into force, commencement or adoption, in that order); WIPO Lex gives Decree-Law No. 6/96 "of March 3, 1996" as promulgated on 25 February 1997, and that day is used;
+- git cannot store dates before 1970, so the one earlier commit (the Copyright Code, promulgated on 27 April 1966) is dated 1970-01-01, with the real day in `In-force:`. Ask for a date with `tools/on.py`, not `git log --before`.
+
+Each UN treaty action is credited to the action (`Ratification: Convention on the Rights of the Child ...`), each WIPO Lex treaty to the treaty (`treaty-19793@wipo-int.invalid`), and catalogue entries to their day (`Catalogue entries of 1984-05-16`), each with an e-mail address that cannot exist; these are records, not laws. The first version of the UN list, and the legal-system facts (one version, dated 30 October 2026, the day they were read), are credited to the publisher, `World Intellectual Property Organization (WIPO Lex) and Wikidata` (`Kind: publisher`). The committer is Lexifina.
 
 ## How it is checked
 
-Every version is read back from git on the day it took effect and on the day before (`tools/check_repo.py`) and must match `corpus.json`; results are in `REPRODUCE.md`.
+- `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before, and both must match the corpus the history was built from, whose hash is in [`data/corpus.sha256`](data/corpus.sha256); it also checks that every commit's trailers parse, that `main` has no merge commits and that no commit is dated in the future.
+- `tools/build.py` writes the history from that one corpus file, and the same corpus gives the same commit hashes. [`REPRODUCE.md`](REPRODUCE.md), written at the build on 2026-10-30, records the checks as not yet run for that build and no second build compared.
+- Only facts are taken from the sources: each file holds a name, dates and the page they came from, and no text of any law or treaty.
 
-## What "author" means
+## What it does not show
 
-The author of a commit is the law that made the change, with an e-mail address that cannot exist (`<law key>@wipo-int.invalid`). Each treaty action or catalogue date is credited to a key that names the record (treaty-<WIPO id>, catalogue-<date>); these are not laws. The committer is always Lexifina.
+- **Law text.** No constitution, code or statute, for the reason above. The catalogue is the short list WIPO Lex holds, mostly intellectual-property laws; it is not a list of Guinea-Bissau's statutes.
+- **Most treaty actions.** The UN list covers the 78 status pages read, and WIPO Lex lists only the treaties it tracks; bilateral treaties are not here.
+- **Reservations and declarations.** The treaty files give names and dates only.
+- **A dated history of the facts.** Wikidata keeps none, and it can be incomplete or wrong.
 
-## Limits
+## Sources
 
-Metadata only: the Constitution, statutes and treaties are named, not reproduced. The treaty list is what WIPO Lex records and omits any treaty it does not track. The next step is an official Boletim Oficial copy with a text layer and a date.
+| Source | Kind | Past versions | Notes |
+| --- | --- | --- | --- |
+| [United Nations Treaty Collection](https://treaties.un.org/) | Status pages of multilateral treaties deposited with the UN Secretary-General | yes, each action on its day | Facts only: treaty names and the dates of Guinea-Bissau's actions; read on 29 October 2026 |
+| [WIPO Lex](https://www.wipo.int/wipolex/en/members/profile/GW) (World Intellectual Property Organization) | Member profile: catalogue of laws, treaty actions | no, one record per law or treaty | Titles, subjects, dates and links; no text; read on 30 October 2026 |
+| [Wikidata](https://www.wikidata.org/) | Facts about the state (CC0), not law | no, one reading | Read on 30 October 2026 |
+
+## Licence
+
+See [`LICENSE`](LICENSE). WIPO Lex content is published under CC BY 4.0, and only facts are copied from it, credited to WIPO, which does not endorse this repository; the Wikidata facts are CC0 1.0; from the UN Treaty Collection only facts are taken, the treaty names and the dates of treaty actions. Lexifina's history, commit messages, tables and tools are CC0 1.0.
+
+No AI model wrote, translated or corrected legal text; the scripts were written by an AI model, and no model runs when the history is built (see [`REPRODUCE.md`](REPRODUCE.md)).
+
+## More
+
+From [lexifina/global-law](https://github.com/lexifina/global-law):
+
+- [FEATURES.md](https://github.com/lexifina/global-law/blob/main/FEATURES.md): every feature, and what every corpus must support (`git blame`, `law.py`, the MCP tools)
+- [FAQ.md](https://github.com/lexifina/global-law/blob/main/FAQ.md): questions and answers · [CONTRIBUTING.md](https://github.com/lexifina/global-law/blob/main/CONTRIBUTING.md): proposing changes · [MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md): the MCP server · [REPRODUCE.md](https://github.com/lexifina/global-law/blob/main/REPRODUCE.md): how it was built · [CHANGELOG.md](https://github.com/lexifina/global-law/blob/main/CHANGELOG.md)
+- [FRESHNESS.md](https://github.com/lexifina/global-law/blob/main/FRESHNESS.md): how current each corpus is · [Monitoring](https://github.com/lexifina/global-law/tree/main/monitoring): whether updates are running · [WATCHING.md](https://github.com/lexifina/global-law/blob/main/WATCHING.md): how each official source is watched for changes
+- [performance/](https://github.com/lexifina/global-law/tree/main/performance): how fast the tools are, measured
+- [visualisations/](https://github.com/lexifina/global-law/tree/main/visualisations): charts and bridges across the world's law
+- [Vulnerabilities](https://github.com/lexifina/global-law/tree/main/vulnerabilities): mistakes in legislation as published
