@@ -8,6 +8,9 @@ This file is written by the build on 2026-10-30, the day the source data was ret
 | --- | --- | --- | --- |
 | WIPO Lex member profile | <https://www.wipo.int/wipolex/en/members/profile/GW> | 2026-10-30 | WIPO content: CC BY 4.0 (https://www.wipo.int/web/terms-of-use); only facts copied |
 | Wikidata | <https://www.wikidata.org/> | 2026-10-30 | CC0 |
+| Assembleia Nacional Popular | <https://www.parlamento.gw/leis>, <https://anp.gw/> | 2026-11-26 | Official text |
+| FAOLEX (FAO) | <https://faolex.fao.org/> (records listed from its public sitemaps) | 2026-11-26 | Non-commercial reuse with acknowledgement; secondary copy |
+| Other official/intergovernmental hosts | named in each act's README | 2026-11-26 | Each host's terms |
 | UN Treaty Collection (MTDSG status pages) | <https://treaties.un.org/> | 2026-10-29 | Facts only (treaty action, date, depositary); no text copied |
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
@@ -62,6 +65,8 @@ No second build of this corpus has been compared yet.
 - Catalogue entries use the date WIPO Lex records (promulgation, entry into force, commencement or adoption, in that order); WIPO Lex gives some laws only "January 1" of a year, which is a placeholder, not a known date; a law with no date is added on the retrieval date.
 - No treaty or law text is included: titles, dates, administering organisation and links only.
 - UN Treaty Collection: 55 multilateral treaties deposited with the UN Secretary-General, with the state's signature, ratification, accession, succession, acceptance or approval dates. Facts only; one version per action date, with the first version credited to the action. Treaties outside the 78 status pages read are not listed.
+
+- Law text (2026-11-26): 142 acts committed after the metadata history by `scripts/guinea-bissau-law/runner/gw_build.py` (fetch: `gw_fetch.py`; ~1 request/s per host). Text comes from each PDF's own text layer (PyMuPDF), columns put in reading order from word positions; no OCR. Article headings garbled by a scanner layer are read in sequence. In-force dates: the act's own rule counted from the Boletim Oficial date (FAOLEX imprint or the PDF masthead), else the publication day, else FAOLEX's date of the act; 61 items were held (no reliable date, act not found in its issue, EU acts, duplicates); the list is in the runner's state.json. The earlier note that no third-party law text is used is superseded by Lexifina's 26 November 2026 decision to use secondary copies, labelled as such.
 
 ## What AI did and did not do
 
