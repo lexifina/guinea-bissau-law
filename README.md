@@ -5,13 +5,13 @@
 <img alt="Bissau-Guinean law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
 </picture>
 
-Guinea-Bissau's law as a git history, on the design every country here shares: one file per unit, one commit per version on the day recorded for it, and the record that made each change as the commit's author. For now it holds no law text, only facts: Guinea-Bissau's treaty actions, a short catalogue of its laws, and facts about its legal system. `git blame` names the record behind every line; `git log` lists every action on a treaty; picking a date gives the record as it stood that day.
+Guinea-Bissau's law as a git history, on the design every country here shares: one file per unit, one commit per version on the day recorded for it, and the record that made each change as the commit's author. It holds the text of the Constitution and of Bissau-Guinean laws and decrees, besides treaty actions and facts about the legal system. `git blame` names the record behind every line; `git log` lists every action on a treaty; picking a date gives the record as it stood that day.
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Guinea-Bissau's national law, which global-law reads at `guinea-bissau/national/acts/`.
 
-**What is in it now:** no law text. [`un-treaties/`](un-treaties/README.md) records Guinea-Bissau's 81 actions (34 signatures, 25 ratifications, 21 accessions and 1 acceptance) on 55 multilateral treaties deposited with the UN Secretary-General, on 42 days from 29 July 1974 to 15 December 2021; [`treaties/`](treaties/README.md) holds WIPO Lex's record of 42 treaties Guinea-Bissau has joined or signed, one version each; [`catalogue/`](catalogue/README.md) lists the 3 laws WIPO Lex records for Guinea-Bissau (title, subject, dates and link): the 1984 Constitution, the Copyright Code of 1966 and Decree-Law No. 6/96 on industrial property; and [`legal-system/`](legal-system/README.md) holds 5 files of facts about the state from Wikidata and WIPO Lex, in one version; they are not law. [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
+**What is in it now:** the text of 142 Bissau-Guinean acts, one file per article (3835 files), each on the day it took effect: the Constitution (the 1984 text as revised in 1996, from the National People's Assembly), codes and framework laws in [`codigos/`](codigos/), and laws, decree-laws, decrees and orders by type and year; [`STRUCTURE.md`](STRUCTURE.md) lists the folders. 5 come from official hosts (the Assembly, ministries) and the rest are secondary copies of the Boletim Oficial, mostly from FAOLEX; 83 are read from the scanner text layer of the published PDF (labelled `Text-source: publisher OCR`; we run no OCR). The earlier records stay: UN and WIPO Lex treaty actions in [`un-treaties/`](un-treaties/README.md) and [`treaties/`](treaties/README.md), a WIPO Lex [`catalogue/`](catalogue/README.md) and [`legal-system/`](legal-system/README.md) facts. [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
 
-**Why there is no law text.** No official online source for Guinea-Bissau's laws was found, and its copyright code (Decree-Law No. 46 980 of 27 April 1966, extended to the territory by Decree 679/71) has no clause excluding laws from protection, so no third-party copy of the Constitution or a statute is used. The next step is an official copy of the Boletim Oficial with a text layer and a date.
+**Where the text comes from.** Guinea-Bissau has no online legal portal and no online Boletim Oficial. The Constitution and the electoral and citizenship laws come from the National People's Assembly (parlamento.gw, anp.gw). Most other acts are FAOLEX's copies of Boletim Oficial issues (FAO), tagged `Source-status: secondary copy`; an official copy wins wherever one exists. Acts with no reliable date are held, not guessed; see REPRODUCE.md.
 
 Each UN treaty is one file named from its number in the UN Treaty Collection: `un-treaties/untc-iv-11.md` is the Convention on the Rights of the Child (IV-11). WIPO Lex records are named from its ids: `treaties/treaty-19793.md` is the Paris Agreement, `catalogue/law-07611.md` the Constitution of the Republic of Guinea-Bissau.
 
@@ -65,7 +65,7 @@ Each UN treaty action is credited to the action (`Ratification: Convention on th
 
 ## What it does not show
 
-- **Law text.** No constitution, code or statute, for the reason above. The catalogue is the short list WIPO Lex holds, mostly intellectual-property laws; it is not a list of Guinea-Bissau's statutes.
+- **Most of the law.** There is no online Boletim Oficial: what is here is what the Assembly and FAOLEX publish (strong on environment, fisheries, land, forests and mining). The Civil Code (the Portuguese Code of 1966), the Code of Criminal Procedure and the Commercial Code are not here yet. Amendments are separate acts; no consolidated text is made.
 - **Most treaty actions.** The UN list covers the 78 status pages read, and WIPO Lex lists only the treaties it tracks; bilateral treaties are not here.
 - **Reservations and declarations.** The treaty files give names and dates only.
 - **A dated history of the facts.** Wikidata keeps none, and it can be incomplete or wrong.
@@ -77,6 +77,9 @@ Each UN treaty action is credited to the action (`Ratification: Convention on th
 | [United Nations Treaty Collection](https://treaties.un.org/) | Status pages of multilateral treaties deposited with the UN Secretary-General | yes, each action on its day | Facts only: treaty names and the dates of Guinea-Bissau's actions; read on 29 October 2026 |
 | [WIPO Lex](https://www.wipo.int/wipolex/en/members/profile/GW) (World Intellectual Property Organization) | Member profile: catalogue of laws, treaty actions | no, one record per law or treaty | Titles, subjects, dates and links; no text; read on 30 October 2026 |
 | [Wikidata](https://www.wikidata.org/) | Facts about the state (CC0), not law | no, one reading | Read on 30 October 2026 |
+| [Assembleia Nacional Popular](https://www.parlamento.gw/leis) (parlamento.gw, anp.gw) | Official: Constitution, electoral and citizenship laws, Regimento | one version each | Read on 26 November 2026 |
+| [FAOLEX](https://www.fao.org/faolex/) (FAO) | Secondary copies of Boletim Oficial issues, many with the scanner's text layer (`Text-source: publisher OCR`) | one version per act | Read on 26 November 2026; FAO terms: reuse with acknowledgement |
+| Other hosts named in each folder's README (Alfândegas, WHO, PGR Portugal/DCJRI, UNIOGBIS) | Boletim Oficial copies | one version per act | Read on 26 November 2026 |
 
 ## Licence
 
