@@ -12,6 +12,8 @@ Uma pasta por acto, um ficheiro por artigo (`art-001.md`), com `preambulo.md`, `
 | [`decretos-presidenciais/`](decretos-presidenciais/) | decretos presidenciais, por ano | presidential decrees, by year | 3 |
 | [`despachos/`](despachos/) | despachos, por ano | ministerial orders (despachos), by year | 13 |
 | [`resolucoes/`](resolucoes/) | resoluções, por ano | resolutions, by year | 2 |
+| [`ohada/`](ohada/) | direito da OHADA: `tratado/`, `actos-uniformes/<sigla>-<objecto>/`, `regulamentos/` (em francês; tradução oficial inglesa onde a cópia francesa é digitalizada) | OHADA business law: Treaty, Uniform Acts, CCJA rules (French; OHADA's official English translation where the French copy is a scan) | 12 |
+| [`uemoa/`](uemoa/) | actos da UEMOA: `actos-adicionais/<ano>/`, `regulamentos/<ano>/` (em francês) | UEMOA community acts, by type and year (French) | 4 |
 | [`acordos-internacionais/`](acordos-internacionais/) | acordos bilaterais e de pescas, por ano | bilateral and fisheries agreements published with Guinea-Bissau, by year | 16 |
 
 Nomes: `leis/<ano>/<número>-<objecto>/`, `decretos-lei/<ano>/<número>-<objecto>/`, `codigos/<código>/` (o diploma de aprovação numa subpasta), `constituicao/art-NNN.md`. No máximo 1.000 entradas por pasta.
