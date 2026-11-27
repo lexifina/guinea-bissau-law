@@ -7,9 +7,9 @@
 
 A lei da Guiné-Bissau como história git: um ficheiro por artigo, um commit por acto no dia em que entrou em vigor, e o acto que fez a mudança como autor do commit. Faz parte de [lexifina/global-law](https://github.com/lexifina/global-law). [English](README.md).
 
-**O que contém agora:** o texto de 142 actos guineenses, um ficheiro por artigo (3835 ficheiros): a Constituição (texto de 1984 revisto em 1996, da Assembleia Nacional Popular), códigos e leis-quadro em [`codigos/`](codigos/), e leis, decretos-lei, decretos e despachos por tipo e ano; [`STRUCTURE.md`](STRUCTURE.md) lista as pastas. 5 vêm de fontes oficiais e os restantes são cópias secundárias do Boletim Oficial, sobretudo do FAOLEX; 83 foram lidos da camada de texto do digitalizador no PDF publicado (`Text-source: publisher OCR`; não fazemos OCR). Mantêm-se os registos anteriores: tratados (ONU, WIPO Lex), catálogo WIPO Lex e factos sobre o sistema jurídico.
+**O que contém agora:** o texto de 142 actos guineenses, um ficheiro por artigo (3835 ficheiros): a Constituição (texto de 1984 revisto em 1996, da Assembleia Nacional Popular), códigos e leis-quadro em [`codigos/`](codigos/), e leis, decretos-lei, decretos e despachos por tipo e ano; o direito da OHADA (o Tratado, 8 Actos Uniformes nas versões de 1997 a 2010 e os regulamentos do seu Tribunal, 2.639 ficheiros de artigos) em [`ohada/`](ohada/), e 4 actos da UEMOA em [`uemoa/`](uemoa/), direito comunitário aplicável na Guiné-Bissau; [`STRUCTURE.md`](STRUCTURE.md) lista as pastas. Dos 142 actos nacionais, 5 vêm de fontes oficiais e os restantes são cópias secundárias do Boletim Oficial, sobretudo do FAOLEX; 83 foram lidos da camada de texto do digitalizador no PDF publicado (`Text-source: publisher OCR`; não fazemos OCR). Mantêm-se os registos anteriores: tratados (ONU, WIPO Lex), catálogo WIPO Lex e factos sobre o sistema jurídico.
 
-**De onde vem o texto.** Não há portal jurídico nem Boletim Oficial em linha. A Constituição e as leis eleitorais e da cidadania vêm da Assembleia Nacional Popular; a maior parte dos outros actos são cópias do Boletim Oficial publicadas pelo FAOLEX (FAO), marcadas `Source-status: secondary copy`. Um texto oficial prevalece sempre. Actos sem data fiável ficam retidos (ver REPRODUCE.md).
+**De onde vem o texto.** Não há portal jurídico nem Boletim Oficial em linha. A Constituição e as leis eleitorais e da cidadania vêm da Assembleia Nacional Popular; a maior parte dos outros actos são cópias do Boletim Oficial publicadas pelo FAOLEX (FAO), marcadas `Source-status: secondary copy`. Um texto oficial prevalece sempre. Actos sem data fiável ficam retidos (ver REPRODUCE.md). Os textos da OHADA vêm do seu Jornal Oficial (ohada.org, biblio.ohada.org): em francês quando a cópia oficial tem camada de texto, senão da tradução oficial inglesa da OHADA (edição especial de 24 de Novembro de 2016), marcada `Text-language: en`; prevalece o francês (artigo 42.º do Tratado). Os actos da UEMOA vêm da Comissão da UEMOA (uemoa.int), em francês.
 
 ## Datas
 
@@ -17,7 +17,8 @@ Cada commit tem a data do meio-dia (Africa/Bissau) do dia de entrada em vigor, c
 
 ## O que não contém
 
-- O Código Civil (o Código português de 1966), o Código de Processo Penal e o Código Comercial ainda não estão aqui.
+- O Código Civil (o Código português de 1966) não está aqui: a única cópia oficial em linha (Diário do Governo, 25 de Novembro de 1966) é uma digitalização sem camada de texto. O Código de Processo Penal e o Código Comercial ainda não estão aqui.
+- As versões actuais dos Actos Uniformes da OHADA sobre direito comercial geral (2010), sociedades (2014), insolvência (2015), arbitragem e mediação (2017), contabilidade (2017) e cobrança e execução (2023) não estão aqui: as cópias oficiais são digitalizações e as únicas cópias em texto (ohada.com) exigem autorização escrita.
 - As alterações são actos separados; não há texto consolidado.
 - O texto lido de digitalizações pode ter erros de leitura; em caso de dúvida, consulte o Boletim Oficial.
 
