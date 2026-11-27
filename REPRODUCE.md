@@ -11,6 +11,8 @@ This file is written by the build on 2026-10-30, the day the source data was ret
 | Assembleia Nacional Popular | <https://www.parlamento.gw/leis>, <https://anp.gw/> | 2026-11-26 | Official text |
 | FAOLEX (FAO) | <https://faolex.fao.org/> (records listed from its public sitemaps) | 2026-11-26 | Non-commercial reuse with acknowledgement; secondary copy |
 | Other official/intergovernmental hosts | named in each act's README | 2026-11-26 | Each host's terms |
+| OHADA (Journal officiel; biblio.ohada.org) | <https://www.ohada.org/>, <https://biblio.ohada.org/> | 2026-11-27 | Official text |
+| UEMOA Commission | <https://www.uemoa.int/les-actes> | 2026-11-27 | Official text |
 | UN Treaty Collection (MTDSG status pages) | <https://treaties.un.org/> | 2026-10-29 | Facts only (treaty action, date, depositary); no text copied |
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
@@ -67,6 +69,8 @@ No second build of this corpus has been compared yet.
 - UN Treaty Collection: 55 multilateral treaties deposited with the UN Secretary-General, with the state's signature, ratification, accession, succession, acceptance or approval dates. Facts only; one version per action date, with the first version credited to the action. Treaties outside the 78 status pages read are not listed.
 
 - Law text (2026-11-26): 142 acts committed after the metadata history by `scripts/guinea-bissau-law/runner/gw_build.py` (fetch: `gw_fetch.py`; ~1 request/s per host). Text comes from each PDF's own text layer (PyMuPDF), columns put in reading order from word positions; no OCR. Article headings garbled by a scanner layer are read in sequence. In-force dates: the act's own rule counted from the Boletim Oficial date (FAOLEX imprint or the PDF masthead), else the publication day, else FAOLEX's date of the act; 61 items were held (no reliable date, act not found in its issue, EU acts, duplicates); the list is in the runner's state.json. The earlier note that no third-party law text is used is superseded by Lexifina's 26 November 2026 decision to use secondary copies, labelled as such.
+
+- Community law (2026-11-27): 12 OHADA texts by `scripts/guinea-bissau-law/runner/gw_ohada.py` and 4 UEMOA acts by `gw_uemoa.py`, from the official PDFs' own text layers (no OCR). OHADA versions whose official French copy is a scan come from OHADA's official English translation (Journal officiel, special edition of 24 November 2016) and carry `Text-language: en`. Each is dated by its own entry-into-force clause (a fixed day, 90 days after publication in the Journal officiel, or signature); texts before Guinea-Bissau's UEMOA accession (2 May 1997) are dated on that day. 22 UEMOA acts were held: no signature date or entry-into-force day could be read from the text. Not used: ohada.com (UNIDA; its terms need written permission for collections), the 1966 Civil Code (Diário do Governo scan, no text layer), courtecowas.org's one Guinea-Bissau judgment found (a scan).
 
 ## What AI did and did not do
 
