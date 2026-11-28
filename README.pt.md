@@ -17,7 +17,7 @@ Cada commit tem a data do meio-dia (Africa/Bissau) do dia de entrada em vigor, c
 
 ## O que não contém
 
-- O Código Civil (o Código português de 1966) não está aqui: a única cópia oficial em linha (Diário do Governo, 25 de Novembro de 1966) é uma digitalização sem camada de texto. O Código de Processo Penal e o Código Comercial ainda não estão aqui.
+- O Código Civil (o Código português de 1966, tornado extensivo à Guiné em 1968, em `codigos/codigo-civil/`) e a Lei Geral do Trabalho de 1986 (`codigos/lei-geral-do-trabalho/`, substituída pelo Código do Trabalho de 2022) estão aqui, lidos por OCR (tesseract) a partir de digitalizações do Diário do Governo e do Boletim Oficial: confira a digitalização antes de confiar em qualquer redacção. O Código de Processo Penal (Decreto-Lei 5/93) e o Código Comercial ainda não estão aqui: não se encontrou cópia utilizável.
 - As versões actuais dos Actos Uniformes da OHADA sobre direito comercial geral (2010), sociedades (2014), insolvência (2015), arbitragem e mediação (2017), contabilidade (2017) e cobrança e execução (2023) não estão aqui: as cópias oficiais são digitalizações e as únicas cópias em texto (ohada.com) exigem autorização escrita.
 - As alterações são actos separados; não há texto consolidado.
 - O texto lido de digitalizações pode ter erros de leitura; em caso de dúvida, consulte o Boletim Oficial.
