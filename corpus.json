@@ -1,0 +1,21 @@
+{
+ "corpus": "gw/national/acts",
+ "path": "guinea-bissau/national/acts",
+ "acts": 4,
+ "future_branch": "future",
+ "publisher": "World Intellectual Property Organization (WIPO Lex) and Wikidata",
+ "name": "Guinea-Bissau",
+ "code": "GW",
+ "language": "pt",
+ "coverage": "4 acts, 125 dated versions from 1966-04-27 to 2026-10-30",
+ "history": "in-force",
+ "history_from": "1966-04-27",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: World Intellectual Property Organization (WIPO Lex) and Wikidata.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
