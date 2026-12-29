@@ -17,7 +17,7 @@ top of the current branch, made with git plumbing, so no checkout is needed).
 3. Checks the parse: articles 1 to 29 each once and in order, and the pieces written (title, headings, article labels
    and headings as printed, texts) cover the whole published text, in order, with nothing left over or added (all
    whitespace ignored). Each file is then read back from git and compared with what was rendered.
-4. Writes carta-de-transicao-2025/ (README.md, preambulo.md, art-001.md ... art-029.md) into a temporary index on
+4. Writes textos-constitucionais/carta-de-transicao-2025/ (README.md, preambulo.md, art-001.md ... art-029.md) into a temporary index on
    top of HEAD and commits it, authored by the Charter and dated noon Africa/Bissau (UTC) on 2025-12-08, the day the
    text was made public: under art. 27 the Charter enters into force on its signature by the Parties, and the
    signature date is not printed in the published text. The committer is Lexifina, dated now (never before the
@@ -36,7 +36,7 @@ import urllib.request
 from html.parser import HTMLParser
 
 SOURCE = 'https://ang.gw/comando-militar-divulga-carta-politica-de-transicao/'
-FOLDER = 'carta-de-transicao-2025'
+FOLDER = 'textos-constitucionais/carta-de-transicao-2025'
 IN_FORCE = '2025-12-08'
 AUTHOR = ('Carta Política de Transição de 8 de dezembro de 2025', 'carta-transicao-2025@gb.invalid')
 COMMITTER = ('Lexifina', 'guinea-bissau-law@lexifina.com')
