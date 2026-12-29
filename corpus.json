@@ -15,7 +15,7 @@
  "record_note": "Publisher: World Intellectual Property Organization (WIPO Lex) and Wikidata.",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
   "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
  }
 }
